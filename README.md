@@ -115,10 +115,13 @@ docker run my_project:latest
 ### 캡처
 > git commit
 ![실행화면](./docs/images/git_commit.png)
+
 > git branch
 ![실행화면](./docs/images/git_branch.png)
+
 > git merge
 ![실행화면](./docs/images/gitmerge_1.png)
+
 > git conflict 발생과 해결
 ![실행화면](./docs/images/gitmerge_2.png)
 ![실행화면](./docs/images/gitmerge_3.png)
@@ -163,4 +166,5 @@ SOFTWARE.
 - 개선하고 싶은 점:  실제로 Docker를 활용해 서비스를 구축해보는 어려운 시스템도 수행하기 위해, 더욱 공부 후 도전하고 싶습니다.
 
 ---
+
 
