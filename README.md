@@ -107,8 +107,9 @@ docker run my_project:latest
 
 ### 설명
 ```
-feature_project 브랜치를 생성 후 파일 수정 및 생성
-이후 main과 Merge하여 통합.
+>feature_project 브랜치를 생성 후 파일 수정 및 생성
+>이후 main과 Merge하여 통합과정에서 README파일 컨플릭트 발생
+>README 파일 따로 수정 후 스테이징 영역에 추가하여 컨플릭트 해결 후 Merge 완료.
 ```
 
 ### 캡처
@@ -117,7 +118,10 @@ feature_project 브랜치를 생성 후 파일 수정 및 생성
 > git branch
 ![실행화면](./docs/images/git_branch.png)
 > git merge
-
+![실행화면](./docs/images/gitmerge_1.png)
+> git conflict 발생과 해결
+![실행화면](./docs/images/gitmerge_2.png)
+![실행화면](./docs/images/gitmerge_3.png)
 ---
 
 ## 5. LICENSE 파일  
