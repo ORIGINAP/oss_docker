@@ -59,12 +59,11 @@ int main(){
 ### ✔ 실행 명령어
 ```bash
 # 프로그램 소스 코드
-gcc src/mini.c -o mini
-./mini
-
-
+gcc ./src/2matrix.c -o matrix
+./matrix
+```
 ### 실행 화면 캡처  
-(예: `docs/images/linux-run.png`)
+![실행화면](./docs/images/gcc_run.png)
 
 ---
 
